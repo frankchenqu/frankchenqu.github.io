@@ -59,23 +59,23 @@ B.Eng. at Jiangsu Normal University KeWen College
 ## Conference
 Artificial Intelligence for BioPharma Conference, **2026**, Shanghai, China. (Attendee)
 
-The 28th Thermodynamics Conference, **2024**, Delft, the Netherlands. (Poster Session)
+The 28th Thermodynamics Conference, **2024**, Delft, the Netherlands. (Poster Presentation)
 
-The 6th International Conference on Applied Surface Science, **2024**, Wuzhen, Zhejiang, China. (Poster Session)
+The 6th International Conference on Applied Surface Science, **2024**, Wuzhen, Zhejiang, China. (Poster Presentation)
 
-Diffusion Fundamentals X, **2023**, Tashkent, Uzbekistan. (Poster Session)
+Diffusion Fundamentals X, **2023**, Tashkent, Uzbekistan. (Poster Presentation)
 
 The 11th International Conference on Molecular Simulations and Artificial Intelligence Application, **2023**, Chengdu, China. (Attendee)
 
 The 3rd International Computational Science & Engineering Conference, **2019**, Doha, Qatar. (Oral Presentation)
 
-Diffusion Fundamentals VIII, **2019**, Erlangen, Germany. (Poster Session)
+Diffusion Fundamentals VIII, **2019**, Erlangen, Germany. (Poster Presentation)
 
-European Symposium on Applied Thermodynamics, **2014**, Eindhoven, the Netherlands. (Poster Session)
+European Symposium on Applied Thermodynamics, **2014**, Eindhoven, the Netherlands. (Poster Presentation)
 
-Car-Parrinello Molecular Dynamics Program, **2011**, Barcelona, Spain. (Poster Session)
+Car-Parrinello Molecular Dynamics Program, **2011**, Barcelona, Spain. (Poster Presentation)
 
-Diffusion Fundamentals III, **2009**, Athens, Greece. (Poster Session) [Conference Paper]([https://kns.cnki.net/kcms2/article/abstract?v=_Kb8wOrUs9sOdF4IwS2iOpl3RmlQAtNmKaxBD8BHLR8ApUnbQyja4ICsgZCe1ZPrmiu_pQy4-lGqSBiiqdEmq1hJ0bjbGARGOQIAChzDcDhxGFDfWsjVYHXaPZA_dWxKGIvoE1BlTf7t-ZfsXJVKmg==&uniplatform=NZKPT&language=CHS](https://ul.qucosa.de/landing-page/?tx_dlf[id]=https%3A%2F%2Ful.qucosa.de%2Fapi%2Fqucosa%253A13934%2Fmets))
+Diffusion Fundamentals III, **2009**, Athens, Greece. (Poster Presentation) [Conference Paper](https://diffusion.publia.org/diffusion/article/view/466)
 
 ## Part-time Teaching & Writing
 **2026**
