@@ -29,8 +29,7 @@ categories: pages
 **2007** **Summer Visitor** at North Carolina State University, Raleigh, NC, USA (advisor: Prof. Keith E. Gubbins) 
 
 ## Editorial Experience
-Editorial Board Member, **<em>Scientific Reports</em>** (Nature Portfolio), 2026.12-Present.<br> 
-[Physical Chemistry Section](https://www.nature.com/srep/editors)
+Editorial Board Member, **<em>Scientific Reports</em>** (Nature Portfolio), 2026.12-Present. [Physical Chemistry Section](https://www.nature.com/srep/editors)
 
 ## Mentoring Experience
 **Xiaoya Yan** master student (co-supervised with Prof. Juan Huang) 
@@ -53,7 +52,8 @@ B.Eng. at Changzhou University
 
 B.Eng. at Changzhou University
 
-**Lu Wang** master student (co-supervised with Prof. Yifeng Zhou) [Thesis (in Chinese)](https://kns.cnki.net/kcms2/article/abstract?v=_Kb8wOrUs9sOdF4IwS2iOpl3RmlQAtNmKaxBD8BHLR8ApUnbQyja4ICsgZCe1ZPrmiu_pQy4-lGqSBiiqdEmq1hJ0bjbGARGOQIAChzDcDhxGFDfWsjVYHXaPZA_dWxKGIvoE1BlTf7t-ZfsXJVKmg==&uniplatform=NZKPT&language=CHS)<br>
+**Lu Wang** master student (co-supervised with Prof. Yifeng Zhou) [Thesis (in Chinese)](https://kns.cnki.net/kcms2/article/abstract?v=_Kb8wOrUs9sOdF4IwS2iOpl3RmlQAtNmKaxBD8BHLR8ApUnbQyja4ICsgZCe1ZPrmiu_pQy4-lGqSBiiqdEmq1hJ0bjbGARGOQIAChzDcDhxGFDfWsjVYHXaPZA_dWxKGIvoE1BlTf7t-ZfsXJVKmg==&uniplatform=NZKPT&language=CHS)
+
 B.Eng. at Jiangsu Normal University KeWen College
 
 ## Conference
