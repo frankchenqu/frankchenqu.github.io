@@ -29,7 +29,7 @@ categories: pages
 **2007** **Summer Visitor** at North Carolina State University, Raleigh, NC, USA (advisor: Prof. Keith E. Gubbins) 
 
 ## Editorial Experience
-**<em>Scientific Reports</em>** (Nature Portfolio), Editorial Board Member, 2026.12-present
+Editorial Board Member, **<em>Scientific Reports</em>** (Nature Portfolio), December 2026–Present. [Physical Chemistry](https://www.nature.com/srep/editors)
 
 ## Mentoring Experience
 **Xiaoya Yan** master student (co-supervised with Prof. Juan Huang) 
