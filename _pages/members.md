@@ -2,7 +2,7 @@
 layout: single
 title: Qu Chen (Frank)
 permalink: /members/
-date: 2026-10-09
+date: 2026-12-04
 categories: pages
 ---
 
@@ -27,6 +27,9 @@ categories: pages
 **2008** **Summer Visitor** at Tohoku University, Sendai, Japan
 
 **2007** **Summer Visitor** at North Carolina State University, Raleigh, NC, USA (advisor: Prof. Keith E. Gubbins) 
+
+## Editorial Experience
+**<em>Scientific Reports</em>** (Nature Portfolio), Editorial Board Member, 2026.12-present
 
 ## Mentoring Experience
 **Xiaoya Yan** master student (co-supervised with Prof. Juan Huang) 
