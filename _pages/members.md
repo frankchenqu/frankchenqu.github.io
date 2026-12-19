@@ -31,6 +31,8 @@ categories: pages
 ## Editorial Experience
 Editorial Board Member, **<em>Scientific Reports</em>** (Nature Portfolio), 2026.12-Present. [Physical Chemistry Section](https://www.nature.com/srep/editors)
 
+Guest Editor, **<em>Frontiers in Bioinformatics</em>** (Frontiers Portfolio), 2026.12-Present. [Special Issue: AI in Drug Discovery, Volume II] (https://www.frontiersin.org/research-topics/89998/ai-in-drug-discovery-volume-ii)
+
 ## Mentoring Experience
 **Xiaoya Yan** master student (co-supervised with Prof. Juan Huang) 
 
