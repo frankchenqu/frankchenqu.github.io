@@ -3,14 +3,14 @@ layout: single
 title: "Publications"
 excerpt: "History of my publications in various academic journals."
 permalink: /publications/
-date: 2026-10-30
+date: 2026-12-20
 categories: pages
 toc: true
 toc_label: "Years"
 toc_icon: "columns"
 ---
 
-Web of Science (Clarivate) Total citations 495 as of 2026/10/30; H-index = 13.<br>
+Web of Science (Clarivate) Total citations 501 as of 2026/10/30; H-index = 13.<br>
 ORCID: [0000-0002-4390-0303](https://orcid.org/0000-0002-4390-0303)
 
 ## Work at ZUST
